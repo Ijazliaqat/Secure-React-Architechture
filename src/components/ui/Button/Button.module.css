@@ -1,0 +1,34 @@
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.5rem 1rem;
+  border: 1px solid transparent;
+  border-radius: var(--radius-md, 6px);
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 120ms ease;
+}
+
+.button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.primary {
+  background: var(--color-primary, #2563eb);
+  color: #fff;
+}
+
+.secondary {
+  background: var(--color-surface, #f1f5f9);
+  color: var(--color-text, #0f172a);
+  border-color: var(--color-border, #cbd5e1);
+}
+
+.ghost {
+  background: transparent;
+  color: var(--color-text, #0f172a);
+}

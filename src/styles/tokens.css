@@ -1,0 +1,15 @@
+:root {
+  --color-primary: #2563eb;
+  --color-text: #0f172a;
+  --color-surface: #f1f5f9;
+  --color-border: #cbd5e1;
+  --radius-md: 6px;
+  --space-sm: 0.5rem;
+  --space-md: 1rem;
+}
+
+[data-theme='dark'] {
+  --color-text: #e2e8f0;
+  --color-surface: #1e293b;
+  --color-border: #334155;
+}

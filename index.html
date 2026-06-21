@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <!--
+      A strict Content-Security-Policy should be delivered as an HTTP RESPONSE
+      HEADER from your server/CDN (preferred over a meta tag). Example:
+        Content-Security-Policy: default-src 'self';
+          connect-src 'self' https://api.example.com;
+          img-src 'self' data:; style-src 'self'; script-src 'self';
+          object-src 'none'; base-uri 'self'; frame-ancestors 'none'
+    -->
+    <title>Secure SaaS</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/app/main.tsx"></script>
+  </body>
+</html>
