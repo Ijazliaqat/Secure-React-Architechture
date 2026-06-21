@@ -1,0 +1,10 @@
+1. Create the Project
+npm create vite@latest secure-react-saas -- --template react-ts
+
+2. cd into the folder and install the base dependencies.
+
+3. install packages
+npm install react-router-dom @tanstack/react-query axios react-hook-form zod @hookform/resolvers zustand dompurify
+
+4. install dev-dependencies  
+npm install -D vitest @vitest/coverage-v8 jsdom @testing-library/react @testing-library/jest-dom @testing-library/user-event msw @playwright/test eslint prettier husky lint-staged @commitlint/cli @commitlint/config-conventional eslint-plugin-boundaries
